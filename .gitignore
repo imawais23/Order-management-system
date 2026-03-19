@@ -1,0 +1,13 @@
+*.pyc
+*~
+__pycache__
+myvenv
+venv
+ENV
+env
+.env
+db.sqlite3
+.DS_Store
+media/
+static/
+.vscode/
